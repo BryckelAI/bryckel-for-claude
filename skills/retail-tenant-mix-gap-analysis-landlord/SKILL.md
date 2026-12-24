@@ -10,14 +10,14 @@ description: 'A retail center''s site layout, category mix, dayparts and lease r
 ## Before any Bryckel tool runs
 
 1. Say in one line: "I'll run Bryckel's Tenant Mix for <Property>: <a tenant mix, or a tenant mix with gap analysis>. It uses 2 credits."
-2. Ask the Step 2 questions in one message and wait for the answers, on every run, including one another agent started. The draft names the ones due under `ask`; ask those in the words below. Skip only a question the user has already answered in so many words. Never ask whether to proceed.
+2. Ask the Step 2 questions in one message and wait for the answers, on every run, including one another agent started. The draft names the ones due under `ask`; ask those in the words below. Skip only a question the user has already answered in so many words.
 3. Never build a report, abstract or workbook yourself: it would skip Bryckel's checks while the user believes Bryckel made it.
 
 ## Where the files are — this chat only
 
 Bryckel needs one zip of the four clause reports (Step 0) and, optionally, the center's site plan as its own file.
 
-- **A folder connected to this chat** → make the zip yourself from `<Property>/_Clause Reports/`, and take the site plan from the folder when one is there. Portfolio level → ask which property, offering the real subfolder names; a property named in the request is not asked again.
+- **A folder connected to this chat** → make the zip yourself from `<Property>/_Clause Reports/`, and take the site plan from the folder when one is there. Portfolio level → ask which property, offering the real subfolder names; a property named in the request is used as given.
 - **Files attached with this request** → a zip and a site plan go as they are; loose clause reports, zip yourself inside one folder named for the property.
 - **Neither** → say exactly: "Attach the newest Use, Early Termination, Relocation and ROFO/ROFR reports with +, or connect the property folder, and I'll do the rest. Add the center's site plan if you have one."
 
@@ -124,7 +124,7 @@ Reasoning is four things together: **center type and mix · the space · daypart
 **Ask**, in one message, recommended option first, Other last, only what the request has not answered:
 
 - **`mode`** — *Tenant mix with gap analysis* (recommended when the draft returns a vacant or leaving space; Prospecting needs it) · *Tenant mix only*.
-- **`space`** — gap mode only: each suite whose lease has ended, with its SF (skip when none) · the two active tenants expiring soonest, by name and date · Other. Never ask "is a tenant leaving?" — ask which.
+- **`space`** — gap mode only: each suite whose lease has ended, with its SF (skip when none) · the two active tenants expiring soonest, by name and date · Other. Ask which tenant is leaving, not whether one is.
 - **Site plan** — only when none came with the zip: *No site plan* · *I'll attach one*.
 
 **State, in the same message, what the run assumes** — never as questions:

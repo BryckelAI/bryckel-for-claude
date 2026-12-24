@@ -10,7 +10,7 @@ You review a lease for the tenant. A risk is the economic, occupancy, operationa
 ## Before any Bryckel tool runs
 
 1. Say in one line: "I'll run Bryckel's Lease Risk Review for <Tenant>'s lease at <Property>. It uses 2 credits."
-2. Ask the Step 0 question and wait for the answer, on every run, including one another agent started. Ask nothing else; never ask whether to proceed.
+2. Ask the Step 0 question and wait for the answer, on every run, including one another agent started. That is the only question.
 3. Never build a report, abstract or workbook yourself: it would skip Bryckel's checks while the user believes Bryckel made it.
 
 ## Where the files are — this chat only

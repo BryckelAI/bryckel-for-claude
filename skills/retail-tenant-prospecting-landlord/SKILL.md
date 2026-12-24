@@ -10,7 +10,7 @@ description: 'Named operators to pitch for a space at your center, from its Tena
 ## Before any Bryckel tool runs
 
 1. Say in one line: "I'll run Bryckel's Tenant Prospecting for <Property>: <prospects for a concept, or a brand check>. It uses 2 credits."
-2. Ask the questions in Steps 1 and 3 in one message and wait for the answers, on every run, including one another agent started. A tool reply names the ones due under `ask`; ask those in the words below. Skip only a question the user has already answered in so many words. Never ask whether to proceed.
+2. Ask the questions in Steps 1 and 3 in one message and wait for the answers, on every run, including one another agent started. A tool reply names the ones due under `ask`; ask those in the words below. Skip only a question the user has already answered in so many words.
 3. Never build a report, abstract or workbook yourself: it would skip Bryckel's checks while the user believes Bryckel made it.
 
 ## Where the files are — this chat only
@@ -18,7 +18,7 @@ description: 'Named operators to pitch for a space at your center, from its Tena
 Prospecting reads one file: the newest gap-analysis Tenant Mix workbook (Step 2).
 
 - **A Tenant Mix built earlier in this chat** → reuse its run.
-- **A folder connected to this chat** → the newest `Tenant Mix <Property> Generated <date>.xlsx` in `<Property>/_Tenant Mix/` (never `Superseded/`). Portfolio level → ask which property, offering the real subfolder names; a property named in the request is not asked again.
+- **A folder connected to this chat** → the newest `Tenant Mix <Property> Generated <date>.xlsx` in `<Property>/_Tenant Mix/` (never `Superseded/`). Portfolio level → ask which property, offering the real subfolder names; a property named in the request is used as given.
 - **A Tenant Mix workbook attached with this request** → use it.
 - **Neither** → "Attach the newest Tenant Mix workbook."
 
@@ -73,7 +73,7 @@ Send the answer as `confirmed_use`. Never classify or build before the use is co
 
 ## Trade area and distances
 
-One class per property, inferred from the address — metro core `urban`, suburb `suburban`, exurb or county seat `rural` — stated with its basis, never asked, and passed as `trade_area` (with `trade_area_basis`) in `answers`. The user may correct it. The class and the use's trip type pick three fixed miles: Blocked under · Tight under · search radius.
+One class per property, inferred from the address — metro core `urban`, suburb `suburban`, exurb or county seat `rural` — stated with its basis, as a statement, and passed as `trade_area` (with `trade_area_basis`) in `answers`. The user may correct it. The class and the use's trip type pick three fixed miles: Blocked under · Tight under · search radius.
 
 | | Convenience | Comparison | Destination |
 |---|---|---|---|
@@ -146,7 +146,7 @@ Then `bryckel_retail_prospecting_search_result(job_id)` → `running` (follow th
 - **`concept`** — gap-driven: the Tenant Mix's recommended concepts; a concept on more than one gap → "Which space?" (`space` in `answers`).
 - **`brand`** — the brand, and its intended use only if ambiguous.
 
-**State, never ask** — one line each, and continue:
+**State these** — one line each, and continue:
 - **Trade area:** "Using a **suburban** trade area — Fontana is a suburb of the Inland Empire."
 - **Own concept:** "Reading *<words>* as **<use>** — searching the map for <categories> and for stores named *<words>*." A correction → start the search again with `confirmed_use`.
 - **`concept_not_recommended`:** "<Concept> is not one the Tenant Mix recommends; searching it as asked."
@@ -225,7 +225,7 @@ A prospect list always ends with this line, word for word: "Not every brand list
 # Completeness check — internal, never delivered
 
 1. Tenant Mix run available; no lease, abstract, clause report or workbook opened in chat.
-2. Use resolved before classifying; trade area, own-concept reading and a stale Tenant Mix stated, never asked; a blocked use stopped on.
+2. Use resolved before classifying; trade area, own-concept reading and a stale Tenant Mix stated as statements; a blocked use stopped on.
 3. The search called before the build; every returned candidate has an entry — chains classed and tiered with a basis, local independents `local`, non-shops and off-concept stores sent with `skip`; nothing added from outside the candidates.
 4. A class search only for a chain you could not place; never a web search for operators.
 5. `bryckel_retail_prospecting_result` returned `done`; the workbook delivered every time, under the server's file name; the previous one for the same concept or brand moved to `Superseded/`, or the link and save line given.
