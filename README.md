@@ -10,9 +10,9 @@ Bryckel adds commercial real estate agents for retail landlords to Claude. Each 
 2. In Connectors, choose Connect next to Bryckel AI and sign in with your work Microsoft account or an email code.
 3. Under Settings › Capabilities, allow network egress to `mcp.bryckel.ai`. Then start a new chat and say, for example, "Abstract this lease."
 
-## Credits
+## Access and credits
 
-Each run uses 2 credits, charged only when the report is made. New workspaces get 6 welcome credits; plans are at bryckel.ai/plans.
+Each run uses 2 credits, charged only when the report is made. To get access, visit bryckel.ai/claude-chatgpt-commercial-real-estate or email support@bryckel.ai.
 
 ## Your data
 
