@@ -1,14 +1,12 @@
-Bryckel adds commercial real estate agents to Claude. Each agent reads your lease or property documents, and Bryckel's servers build the deliverable: an Excel workbook, plus a visual report for some agents.
+Bryckel adds commercial real estate agents for retail landlords to Claude. Each agent reads your lease or property documents, and Bryckel's servers build the deliverable: an Excel workbook, plus a visual report for some agents.
 
 ## Agents
 
 - **Retail landlord:** Long Abstract, Property Clause Reports, Tenant Mix and Gap Analysis, Tenant Prospecting
-- **Office landlord:** Long Abstract, Clause Reports, Stacking Plan
-- **Office tenant:** Long Abstract, Clause Reports, Lease Risk Review
 
 ## Set up
 
-1. Install the Bryckel plugin (Claude Pro, Max, Team or Enterprise).
+1. Install the bryckel-retail-landlord-claude plugin (Claude Pro, Max, Team or Enterprise).
 2. In Connectors, choose Connect next to Bryckel AI and sign in with your work Microsoft account or an email code.
 3. Under Settings › Capabilities, allow network egress to `mcp.bryckel.ai` and `files.bryckel.ai`. Then start a new chat and say, for example, "Abstract this lease."
 

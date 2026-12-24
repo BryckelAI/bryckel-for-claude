@@ -1,6 +1,6 @@
 {
-  "name": "bryckel-for-claude",
-  "description": "AI agents for commercial real estate: lease abstracts, clause reports, tenant mix, prospecting, stacking plans and lease risk reviews.",
+  "name": "bryckel-retail-landlord-claude",
+  "description": "Bryckel AI agents for retail landlords: lease abstracts, property clause reports, tenant mix and gap analysis, and tenant prospecting.",
   "author": {
     "name": "Bryckel",
     "email": "support@bryckel.ai",
@@ -13,7 +13,7 @@
     "lease abstraction",
     "lease administration",
     "retail leasing",
-    "office leasing"
+    "shopping center"
   ],
   "version": "1.0.0",
   "privacyPolicyUrl": "https://www.bryckel.ai/legal-policies/mcp-connector-privacy-policy"
