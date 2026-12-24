@@ -15,7 +15,7 @@
     "retail leasing",
     "office leasing"
   ],
-  "version": "1.0.1",
+  "version": "1.0.0",
   "privacyPolicyUrl": "https://www.bryckel.ai/legal-policies/mcp-connector-privacy-policy",
   "icon": ".claude-plugin/icon.png"
 }
