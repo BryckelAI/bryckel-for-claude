@@ -1,21 +1,6 @@
 ---
 name: retail-tenant-prospecting-landlord
 description: 'Named operators to pitch for a space at your center, from its Tenant Mix: nearest-store distance, exclusive conflicts and expansion news, with a trade-area map; or a check on one brand. An Excel workbook and a visual report. Needs: a Tenant Mix with gap analysis. Not for what a space can be (Tenant Mix).'
-prompts:
-- name: retail-tenant-prospecting-landlord
-  title: Tenant Prospecting
-  description: 'Operators to pitch for a space, or a check on one brand. Needs: a Tenant Mix with gap analysis.'
-  request: Find tenant prospects for a space with the Bryckel Retail Tenant Prospecting & Backfill agent.
-- name: retail-brand-check-landlord
-  title: Brand Check
-  description: 'Whether a named brand can come to the center, including distance and exclusive-use conflicts. Needs: a Tenant Mix with gap analysis.'
-  request: Run a brand check for a property with the Bryckel Retail Tenant Prospecting & Backfill agent.
-questions:
-- id: pathway
-- id: concept
-  when: {answer: pathway, is: [gap-driven prospect list, own concept]}
-- id: brand
-  when: {answer: pathway, is: brand check}
 ---
 
 # Retail Tenant Prospecting — Landlord

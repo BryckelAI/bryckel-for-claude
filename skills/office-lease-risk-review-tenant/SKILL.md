@@ -1,11 +1,6 @@
 ---
 name: office-lease-risk-review-tenant
 description: 'Scores the risk your office or industrial lease, or coworking, serviced or managed office licence, creates for you, from the draft or executed document + amendments, before signing, renewal or audit; add a market report for a market check. An Excel workbook and a visual report. Not for retail, landlord or abstracting.'
-prompts:
-- name: office-lease-risk-review-tenant
-  title: Office Lease Risk Review (Tenant)
-  description: 'Score the risk in your lease or coworking licence before signing, renewal or audit. Needs: the draft or executed lease or licence + amendments.'
-  request: Review our office lease for risk with the Bryckel Office Lease Risk Review (Tenant) agent.
 ---
 
 # Tenant-Side Office / Industrial Lease Risk Review

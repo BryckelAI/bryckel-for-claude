@@ -1,19 +1,6 @@
 ---
 name: retail-tenant-mix-gap-analysis-landlord
 description: 'A retail center''s site layout, category mix, dayparts and lease risks (expirations, termination, co-tenancy, go-dark); with gap analysis, the blocked uses and backfill concepts for up to three vacant or leaving spaces. An Excel workbook and a visual report. Needs: the Use, Early Termination, Relocation and ROFO/ROFR clause reports. Not for naming brands (Prospecting).'
-prompts:
-- name: retail-tenant-mix-landlord
-  title: Tenant Mix
-  description: 'Site layout, category mix, dayparts and lease risks (expirations, termination, co-tenancy, go-dark), with gap analysis for vacant or leaving spaces. Needs: the Use, Early Termination, Relocation and ROFO/ROFR clause reports.'
-  request: Run a tenant mix for a property with the Bryckel Retail Tenant Mix & Gap Analysis agent.
-- name: retail-tenant-gap-analysis-landlord
-  title: Tenant Gap Analysis
-  description: 'Blocked uses and backfill concepts for a vacant or leaving space. Needs: the Use, Early Termination, Relocation and ROFO/ROFR clause reports.'
-  request: Run a tenant mix with gap analysis for a vacant or leaving space with the Bryckel Retail Tenant Mix & Gap Analysis agent.
-questions:
-- id: mode
-- id: space
-  when: {answer: mode, is: gap}
 ---
 
 # Retail Tenant Mix & Gap Analysis — Landlord

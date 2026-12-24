@@ -1,18 +1,6 @@
 ---
 name: office-clause-report-tenant
 description: 'Builds all 10 clause reports for your locations, a region or a country in one run, reporting each clause across them (Operating Expenses, Tax, Use, Transfer, Relocation, ROFO/ROFR, Early Termination, Renewal Options, Surrender and Restoration, Lender), from your Long Abstracts: an Excel workbook per report, and the visual reports you choose. Needs: a Long Abstract in each location folder. Not for retail, landlord or abstracting.'
-prompts:
-- name: office-clause-report-tenant
-  title: Office Tenant Portfolio Clause Report
-  description: '10 clause reports, each reporting one clause across your locations, a region or a country. Needs: a Long Abstract per location.'
-  arguments:
-  - name: clause
-    description: Report to show first (opex, taxes, use, transfer, relocation, rofo-rofr, early-termination, renewal-options, surrender, lender)
-    required: false
-  - name: scope
-    description: Portfolio, region or country
-    required: false
-  request: Generate the clause reports, {clause} first, across our locations in {scope} with the Bryckel office tenant clause report agent.
 ---
 
 # Office Clause Report — Tenant, Global Portfolio

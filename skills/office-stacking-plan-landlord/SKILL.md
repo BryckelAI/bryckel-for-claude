@@ -1,11 +1,6 @@
 ---
 name: office-stacking-plan-landlord
 description: 'Floor-by-floor stacking plan of an office property, flat for single-level buildings: tenants by lease status, rent, rights, next notice date and vacancy. An Excel workbook and a visual report. Needs: the Long Abstracts, the Renewal Options, ROFO/ROFR, Early Termination and Relocation clause reports, and the current rent roll (or the previous stacking plan). Not for retail or tenant.'
-prompts:
-- name: office-stacking-plan-landlord
-  title: Office Stacking Plan
-  description: 'Floor-by-floor stack with expiries, rents, rights and vacancy. Needs: the Long Abstracts, the Renewal Options, ROFO/ROFR, Early Termination and Relocation clause reports, and the rent roll.'
-  request: Build a stacking plan for a property with the Bryckel Office Stacking Plan (Landlord) agent.
 ---
 
 # Office Stacking Plan — Landlord

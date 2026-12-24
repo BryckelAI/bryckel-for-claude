@@ -1,15 +1,6 @@
 ---
 name: retail-property-clause-report-landlord
 description: 'Builds all 10 clause reports for a retail center in one run, reporting each clause across all tenants (CAM, Tax, Use, Transfer, Relocation, ROFO/ROFR, Early Termination, Co-Tenancy, Renewal Options, Lender), from the Long Abstracts: an Excel workbook per report, and the visual reports you choose. Needs: a Long Abstract in each tenant folder. Not for abstracting.'
-prompts:
-- name: retail-property-clause-report-landlord
-  title: Retail Landlord Property Clause Report
-  description: '10 clause reports, each reporting one clause across every tenant at your center. Needs: a Long Abstract per tenant.'
-  arguments:
-  - name: clause
-    description: Report to show first (cam, taxes, use, transfer, relocation, rofo-rofr, early-termination, co-tenancy, renewal-options, lender)
-    required: false
-  request: Generate the clause reports, {clause} first, across all tenants at a property with the Bryckel retail landlord clause report agent.
 ---
 
 # Retail Property Clause Report — Landlord

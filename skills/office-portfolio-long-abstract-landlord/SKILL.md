@@ -1,15 +1,6 @@
 ---
 name: office-portfolio-long-abstract-landlord
 description: 'Long abstract of an office, campus or industrial lease or licence at your property, and updates a Bryckel Long Abstract when a new amendment, option notice or commencement letter arrives: all 38 clauses, each with a clause summary and data fields, rent schedule and critical dates, in one Excel workbook per tenant. Not for retail or tenant.'
-prompts:
-- name: office-portfolio-long-abstract-landlord
-  title: Office Long Lease Abstract (Landlord)
-  description: 'Abstract a lease, or update a Bryckel Long Abstract with a new amendment. Needs: the lease + amendments.'
-  request: Abstract an office lease with the Bryckel Office Portfolio Long Abstract (Landlord) agent.
-- name: office-portfolio-long-abstract-landlord-reabstraction
-  title: Office Long Lease Re-abstraction (Landlord)
-  description: Add a new amendment, option notice or commencement letter to an existing office lease abstract.
-  request: Re-abstract an existing office lease abstract with a new document, using the Bryckel Office Portfolio Long Abstract (Landlord) agent.
 ---
 
 # Landlord-Side Office / Industrial Portfolio Long Abstract

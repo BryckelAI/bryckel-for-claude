@@ -1,15 +1,6 @@
 ---
 name: office-portfolio-long-abstract-tenant
 description: 'Long abstract of a tenant''s office or industrial lease, and updates a Bryckel Long Abstract when a new amendment, option notice or commencement letter arrives: all 43 clauses, each with a clause summary and data fields, in one Excel workbook per location. Reads English, Japanese, Korean, Chinese, German, French and Spanish leases. Not for retail or landlord.'
-prompts:
-- name: office-portfolio-long-abstract-tenant
-  title: Office Long Lease Abstract (Tenant)
-  description: 'Abstract a lease in 7 languages, or update a Bryckel Long Abstract with a new amendment. Needs: the lease + amendments.'
-  request: Abstract our office lease with the Bryckel Office Portfolio Long Abstract (Tenant) agent.
-- name: office-portfolio-long-abstract-tenant-reabstraction
-  title: Office Long Lease Re-abstraction (Tenant)
-  description: Add a new amendment, option notice or commencement letter to an existing lease abstract.
-  request: Re-abstract an existing lease abstract with a new document, using the Bryckel Office Portfolio Long Abstract (Tenant) agent.
 ---
 
 # Tenant-Side Office / Industrial Long Abstract — Global Portfolio

@@ -1,15 +1,6 @@
 ---
 name: retail-portfolio-long-abstract-landlord
 description: 'Long abstract of a retail lease or licence at your center, and updates a Bryckel Long Abstract when a new amendment, option notice or commencement letter arrives: all 42 clauses, each with a clause summary and data fields, rent schedule and critical dates, in one Excel workbook per tenant. Not for office or industrial.'
-prompts:
-- name: retail-portfolio-long-abstract-landlord
-  title: Retail Long Lease Abstract (Landlord)
-  description: 'Abstract a lease, or update a Bryckel Long Abstract with a new amendment. Needs: the lease + amendments.'
-  request: Abstract a retail lease with the Bryckel Retail Portfolio Long Abstract (Landlord) agent.
-- name: retail-portfolio-long-abstract-landlord-reabstraction
-  title: Retail Long Lease Re-abstraction (Landlord)
-  description: Add a new amendment, option notice or commencement letter to an existing retail lease abstract.
-  request: Re-abstract an existing retail lease abstract with a new document, using the Bryckel Retail Portfolio Long Abstract (Landlord) agent.
 ---
 
 # Landlord-Side Retail Portfolio Long Abstract
