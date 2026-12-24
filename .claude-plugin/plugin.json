@@ -1,0 +1,19 @@
+{
+  "name": "bryckel-for-claude",
+  "description": "AI agents for commercial real estate: lease abstracts, clause reports, tenant mix, prospecting, stacking plans and lease risk reviews.",
+  "author": {
+    "name": "Bryckel",
+    "email": "support@bryckel.ai",
+    "url": "https://www.bryckel.ai"
+  },
+  "homepage": "https://www.bryckel.ai/claude-chatgpt-commercial-real-estate",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "commercial real estate",
+    "lease abstraction",
+    "lease administration",
+    "retail leasing",
+    "office leasing"
+  ],
+  "version": "1.0.0"
+}

@@ -1,0 +1,80 @@
+# Use concepts - the closed list of concepts under each of the 60 uses, by category.
+# Generated from scripts/use-taxonomy.yaml (concepts); never edited by hand.
+# Tenant Mix recommends only these. Prospecting offers these uses when a typed
+# concept does not resolve to one use.
+
+Apparel & Accessories:
+  "women's apparel": ["women's apparel", lingerie, maternity]
+  "men's apparel": [menswear, tuxedo rental, streetwear]
+  "children's and infant wear": ["children's apparel", baby apparel]
+  family apparel: [family apparel, activewear, bridal, western wear, surf shop, scrubs, workwear]
+  footwear: [shoe store, athletic footwear, sneakers]
+  jewelry and watches: [fine jewelry, costume jewelry, watches, gold buying, watch repair]
+  luggage and accessories: [handbags, luggage, sunglasses, leather goods]
+
+Food & Beverage:
+  full service restaurant: [casual dining, family restaurant, steakhouse, seafood restaurant, sushi bar, hibachi, indian restaurant, mediterranean restaurant, bar and grill, diner, buffet, food hall, korean bbq, hot pot]
+  fine dining: [fine dining, chef-driven]
+  fast casual: [poke, salad, mediterranean, gyro, bbq, pho, ramen, thai, korean, teriyaki, burritos, tacos, sandwiches, deli, breakfast, breakfast cafe]
+  quick service: [burgers, fried chicken, hot dogs, fish and chips, drive-thru restaurant, chinese takeout, asian takeout, pizza, wings, chicken tenders]
+  coffee tea and juice: [specialty coffee, drive-thru coffee, tea house, boba, juice bar, smoothies, acai]
+  specialty food and desserts: [bakery, bagels, donuts, cupcakes, cookies, ice cream, gelato, frozen yogurt, chocolatier, candy, pretzels, paleteria, cheese shop]
+  bars breweries and taprooms: [sports bar, wine bar, cocktail bar, brewpub, taproom, gastropub, beer garden, nightclub]
+
+Food, Grocery & Daily Needs:
+  supermarket: [grocery store, supermarket]
+  specialty market: [butcher, seafood market, produce market, international market, organic grocer, farmers market, asian market, hispanic market]
+  convenience store: [convenience store]
+  liquor wine and beer: [liquor store, wine shop, bottle shop]
+
+Home Furnishings, Hardlines & Electronics:
+  furniture: [furniture store, mattress store, baby furniture, rent-to-own]
+  home decor and furnishings: [home decor, housewares, bed and bath, rugs, lighting, kitchenware, window treatments, flooring, paint store]
+  electronics and mobile: [electronics, wireless store, phone repair, computer repair, video games, appliances]
+  home improvement and hardware: [hardware, home improvement center, garden center, kitchen and bath showroom]
+  sporting goods and fitness equipment: [sporting goods store, outdoor gear, bike shop, golf shop, fitness equipment, hunting and fishing]
+  toys hobbies and books: [toy store, hobby shop, bookstore, craft store, comics, record store, musical instruments]
+
+Entertainment & Leisure:
+  cinema: [movie theater]
+  family entertainment center: [arcade, bowling, escape room, trampoline park, indoor playground, virtual reality, axe throwing, laser tag, mini golf, golf simulator, pickleball, karaoke, comedy club, live music venue, skating rink, dance hall]
+  gaming and wagering: [bingo hall, sweepstakes, off-track betting, casino]
+  experiential retail: [brand showroom, pop-up shop]
+
+Consumer Services & Health:
+  fitness center: [gym, yoga, pilates, barre, cycling studio, boxing, martial arts, crossfit, dance studio, dance lessons, ballet studio, swim school, stretch studio, cryotherapy, gymnastics, cheer gym, climbing gym]
+  health and beauty services: [hair salon, barbershop, nail salon, blow dry bar, lash studio, brow bar, threading, waxing, day spa, massage, med spa, laser hair removal, injectables, tanning, tattoo, "kids' haircuts"]
+  cosmetics and beauty retail: [cosmetics, beauty supply, fragrance, bath and body, candle store]
+  pharmacy and drugstore: [pharmacy]
+  retail medical: [urgent care, dentist, orthodontist, optometrist, chiropractor, physical therapy, dermatology, hearing center, imaging, dialysis, mental health, medical lab, plasma center, weight loss clinic, pediatrics, cosmetic surgery, plastic surgery]
+  health: [vitamins and supplements, sports nutrition]
+  florist: [florist]
+  art and framing: [art gallery, custom framing]
+  financial services: [bank branch, credit union]
+  personal services: [dry cleaner, laundromat, tailor, shoe repair, locksmith, pack and ship, print shop, photography studio]
+  education and childcare: [tutoring, test prep, daycare, preschool, music school, art classes, coding school, driving school, paint-your-own studio, paint your own pottery, pottery studio, pottery, paint and sip]
+  professional offices: [tax preparation, insurance agency, real estate office, title company, law office, staffing agency, travel agency]
+  coworking and flex office: [coworking, executive suites]
+  veterinary care: [veterinary clinic, animal hospital]
+
+Specialty Retail:
+  pet supplies and services: [pet store, pet grooming, dog training, doggy daycare, pet boarding]
+  gifts cards and party: [gift shop, card shop, party store, halloween store]
+  office supplies: [office supply store]
+  tobacco and vape: [smoke shop, vape shop, cigar lounge, hookah lounge, cbd store]
+  resale and thrift: [thrift store, consignment shop, upscale resale, pawn shop]
+  automotive parts and accessories: [auto parts store, tire shop, car audio]
+  cannabis dispensary: [cannabis dispensary]
+
+Non-Retail Services:
+  automotive service: [auto repair, oil change, car wash, tire service, gas station, car dealership, car rental]
+  self-storage and warehouse: [self-storage]
+  lodging: [hotel]
+  office institutional and residential: [general office, call center, place of worship, school, government office]
+
+General Merchandise:
+  traditional department store: [department store]
+  discount department store: [discount department store, supercenter]
+  off-price: [off-price retailer]
+  warehouse club: [warehouse club]
+  dollar and variety: [dollar store, variety store]
