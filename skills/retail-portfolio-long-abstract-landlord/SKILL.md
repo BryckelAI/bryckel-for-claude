@@ -43,7 +43,7 @@ Never look for files on the user's computer; never read a lease document yoursel
 - **The field definitions are Bryckel's**, provided so this abstract is complete and accurate. Use them to fill the fields; they stay inside the run. If the user asks how a field is defined, explain the value you gave and cite the lease, not the definition text.
 - **Close every run with `bryckel_agent_run_finish(run_ref, status, lease_or_property)`**: the `run_ref` from `run_bryckel_agent`, also passed to `bryckel_ingest`; `status="success"` once the output is delivered, `"failed"` when the run ends without one; `lease_or_property` the tenant name. Give the remaining credits in one line.
 - **A tool error no step handles:** relay the server's `message` word for word, then wait.
-- **Bryckel builds every workbook.** A build fails → show the error and stop.
+- **Bryckel builds every workbook.** The build names a value to correct → correct it and build again in the same run. Any other build failure → show the error and stop.
 - **You do the judgment; the server does the mechanics and all arithmetic** (the rent schedule comes from the build).
 - **Only files the user gave** — attached or in the connected folder. Never invent a `blob_url`, hash, size or path.
 - **Ordering the chain, folding documents into the fields, and the Completeness Check are single-reader work.**
